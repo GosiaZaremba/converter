@@ -5,7 +5,38 @@
 		<meta
 			name="viewport"
 			content="width=device-width, initial-scale=1.0" />
-		<title>Document</title>
+		<link
+			rel="stylesheet"
+			href="converter.css" />
+		<title>Price Converter for Django</title>
 	</head>
-	<body></body>
+	<body>
+		<header>
+			<div>
+				<h1>Price Converter for Django</h1>
+			</div>
+		</header>
+		<div class="container">
+			<div class="input-container">
+				<input
+					type="number"
+					id="price"
+					placeholder="Enter price" />
+			</div>
+			<div id="result">
+				<p id="result-text">Result:</p>
+			</div>
+			<div class="button-container">
+				<button id="convert1-btn">x 9,5</button>
+				<button id="convert2-btn">+ 115%</button>
+				<button id="convert3-btn">+ 60%</button>
+			</div>
+		</div>
+		<footer>
+			<div>
+				<p>&copy; 2023 Created by Gosia Zaremba. All rights reserved.</p>
+			</div>
+		</footer>
+		<script src="converter.js"></script>
+	</body>
 </html>
